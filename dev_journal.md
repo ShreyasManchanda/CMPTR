@@ -1878,3 +1878,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent flagged promotional pricing in 9 cases
 - Confidence threshold at 82%
 
+### 2026-11-07 14:00 — Database Notes
+- PostgreSQL query time: ~1986ms avg
+- 12 analysis records in DB
+- Connection pool stable
+
