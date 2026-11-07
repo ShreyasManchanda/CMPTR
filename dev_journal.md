@@ -1883,3 +1883,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 12 analysis records in DB
 - Connection pool stable
 
+### 2026-11-07 20:30 — Agent Notes
+- Gemini explanation quality: consistent for clear price gaps
+- Ambiguity agent flagged promotional pricing in 6 cases
+- Confidence threshold at 80%
+
