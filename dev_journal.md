@@ -1888,3 +1888,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent flagged promotional pricing in 6 cases
 - Confidence threshold at 80%
 
+### 2026-11-09 12:52 — Crawler Notes
+- JSON-LD extraction success: ~89%
+- Markdown fallback triggered for 4 stores
+- Firecrawl avg latency: 1944ms per page
+
