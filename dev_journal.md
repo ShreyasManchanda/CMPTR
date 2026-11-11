@@ -1929,3 +1929,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 71% confidence
 - Explanation avg length: 87 words
 
+### 2026-11-11 20:30 — Pipeline Health Check
+- Scraper ran on 3 test URLs
+- Normalizer handled 5 currencies
+- Ambiguity agent triggered 39% of the time
+- Avg latency: 1128ms
+
