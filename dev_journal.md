@@ -1940,3 +1940,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 77% confidence
 - Explanation avg length: 55 words
 
+### 2026-11-12 14:00 — Frontend Notes
+- React Query stale time: 30s
+- Recharts renders up to 10 competitor data points
+- Mobile layout pass needed on dashboard cards
+
