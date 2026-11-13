@@ -1950,3 +1950,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Recharts renders up to 9 competitor data points
 - Mobile layout pass needed on dashboard cards
 
+### 2026-11-13 09:00 — Frontend Notes
+- React Query stale time: 60s
+- Recharts renders up to 12 competitor data points
+- Mobile layout pass needed on dashboard cards
+
