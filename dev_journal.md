@@ -1961,3 +1961,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 39% of the time
 - Avg latency: 1186ms
 
+### 2026-11-13 20:30 — Deployment Notes
+- Backend Docker image builds cleanly
+- CORS headers set for Vercel frontend
+- Railway PORT injection confirmed
+
