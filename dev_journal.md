@@ -1955,3 +1955,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - Recharts renders up to 12 competitor data points
 - Mobile layout pass needed on dashboard cards
 
+### 2026-11-13 14:00 — Pipeline Health Check
+- Scraper ran on 9 test URLs
+- Normalizer handled 3 currencies
+- Ambiguity agent triggered 39% of the time
+- Avg latency: 1186ms
+
