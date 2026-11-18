@@ -1986,3 +1986,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 74% confidence
 - Explanation avg length: 53 words
 
+### 2026-11-18 14:00 — Deployment Notes
+- Backend Docker image builds cleanly
+- CORS headers set for Vercel frontend
+- Railway PORT injection confirmed
+
