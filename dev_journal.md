@@ -2012,3 +2012,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 36% of the time
 - Avg latency: 1413ms
 
+### 2026-11-20 11:29 — Pricing Engine Notes
+- Market median verified against manual spot-checks
+- Rules engine withheld recommendation below 79% confidence
+- Explanation avg length: 48 words
+
