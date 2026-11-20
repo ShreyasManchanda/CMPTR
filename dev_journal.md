@@ -2017,3 +2017,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 79% confidence
 - Explanation avg length: 48 words
 
+### 2026-11-20 14:00 — Agent Notes
+- Gemini explanation quality: consistent for clear price gaps
+- Ambiguity agent flagged promotional pricing in 4 cases
+- Confidence threshold at 79%
+
