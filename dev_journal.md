@@ -2073,3 +2073,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 30% of the time
 - Avg latency: 1171ms
 
+### 2026-11-24 14:00 — Crawler Notes
+- JSON-LD extraction success: ~79%
+- Markdown fallback triggered for 4 stores
+- Firecrawl avg latency: 1648ms per page
+
