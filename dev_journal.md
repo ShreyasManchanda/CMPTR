@@ -2083,3 +2083,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 1 stores
 - Firecrawl avg latency: 1555ms per page
 
+### 2026-11-25 09:00 — Agent Notes
+- Gemini explanation quality: consistent for clear price gaps
+- Ambiguity agent flagged promotional pricing in 6 cases
+- Confidence threshold at 78%
+
