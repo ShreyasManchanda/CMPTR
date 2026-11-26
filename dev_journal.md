@@ -2098,3 +2098,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent flagged promotional pricing in 12 cases
 - Confidence threshold at 85%
 
+### 2026-11-26 09:00 — Pipeline Health Check
+- Scraper ran on 9 test URLs
+- Normalizer handled 4 currencies
+- Ambiguity agent triggered 40% of the time
+- Avg latency: 990ms
+
