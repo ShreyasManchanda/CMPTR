@@ -2120,3 +2120,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 7 analysis records in DB
 - Connection pool stable
 
+### 2026-11-27 14:00 — Pricing Engine Notes
+- Market median verified against manual spot-checks
+- Rules engine withheld recommendation below 82% confidence
+- Explanation avg length: 64 words
+
