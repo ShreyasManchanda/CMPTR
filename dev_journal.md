@@ -2130,3 +2130,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 2 stores
 - Firecrawl avg latency: 2109ms per page
 
+### 2026-11-28 20:30 — Pipeline Health Check
+- Scraper ran on 8 test URLs
+- Normalizer handled 5 currencies
+- Ambiguity agent triggered 38% of the time
+- Avg latency: 1424ms
+
