@@ -2188,3 +2188,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 39% of the time
 - Avg latency: 1212ms
 
+### 2026-12-02 14:00 — Pipeline Health Check
+- Scraper ran on 11 test URLs
+- Normalizer handled 2 currencies
+- Ambiguity agent triggered 38% of the time
+- Avg latency: 2066ms
+
