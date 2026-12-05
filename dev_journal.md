@@ -2225,3 +2225,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 1 stores
 - Firecrawl avg latency: 1268ms per page
 
+### 2026-12-06 00:55 — Pricing Engine Notes
+- Market median verified against manual spot-checks
+- Rules engine withheld recommendation below 88% confidence
+- Explanation avg length: 65 words
+
