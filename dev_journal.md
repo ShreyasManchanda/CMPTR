@@ -2245,3 +2245,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - CORS headers set for Vercel frontend
 - Railway PORT injection confirmed
 
+### 2026-12-07 12:02 — Frontend Notes
+- React Query stale time: 30s
+- Recharts renders up to 7 competitor data points
+- Mobile layout pass needed on dashboard cards
+
