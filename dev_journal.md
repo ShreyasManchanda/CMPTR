@@ -2282,3 +2282,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent flagged promotional pricing in 6 cases
 - Confidence threshold at 77%
 
+### 2026-12-09 21:12 — Frontend Notes
+- React Query stale time: 120s
+- Recharts renders up to 8 competitor data points
+- Mobile layout pass needed on dashboard cards
+
