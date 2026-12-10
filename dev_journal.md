@@ -2287,3 +2287,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Recharts renders up to 8 competitor data points
 - Mobile layout pass needed on dashboard cards
 
+### 2026-12-10 11:35 — Crawler Notes
+- JSON-LD extraction success: ~75%
+- Markdown fallback triggered for 4 stores
+- Firecrawl avg latency: 1659ms per page
+
