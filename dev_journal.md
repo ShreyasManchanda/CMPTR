@@ -2304,3 +2304,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 38% of the time
 - Avg latency: 2058ms
 
+### 2026-12-11 09:00 — Frontend Notes
+- React Query stale time: 30s
+- Recharts renders up to 12 competitor data points
+- Mobile layout pass needed on dashboard cards
+
