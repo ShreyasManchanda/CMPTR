@@ -2339,3 +2339,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 3 stores
 - Firecrawl avg latency: 1748ms per page
 
+### 2026-12-13 20:30 — Database Notes
+- PostgreSQL query time: ~2047ms avg
+- 5 analysis records in DB
+- Connection pool stable
+
