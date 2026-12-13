@@ -2334,3 +2334,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - CORS headers set for Vercel frontend
 - Railway PORT injection confirmed
 
+### 2026-12-13 14:00 — Crawler Notes
+- JSON-LD extraction success: ~81%
+- Markdown fallback triggered for 3 stores
+- Firecrawl avg latency: 1748ms per page
+
