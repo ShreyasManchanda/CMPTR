@@ -2354,3 +2354,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 2 stores
 - Firecrawl avg latency: 926ms per page
 
+### 2026-12-15 09:00 — Frontend Notes
+- React Query stale time: 30s
+- Recharts renders up to 9 competitor data points
+- Mobile layout pass needed on dashboard cards
+
