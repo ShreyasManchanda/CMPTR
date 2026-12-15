@@ -2365,3 +2365,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 26% of the time
 - Avg latency: 1273ms
 
+### 2026-12-15 20:30 — Database Notes
+- PostgreSQL query time: ~2067ms avg
+- 9 analysis records in DB
+- Connection pool stable
+
