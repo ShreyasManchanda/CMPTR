@@ -2410,3 +2410,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent flagged promotional pricing in 4 cases
 - Confidence threshold at 78%
 
+### 2026-12-18 23:58 — Pricing Engine Notes
+- Market median verified against manual spot-checks
+- Rules engine withheld recommendation below 80% confidence
+- Explanation avg length: 85 words
+
