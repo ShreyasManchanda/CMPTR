@@ -2415,3 +2415,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 80% confidence
 - Explanation avg length: 85 words
 
+### 2026-12-19 09:00 — Database Notes
+- PostgreSQL query time: ~1128ms avg
+- 4 analysis records in DB
+- Connection pool stable
+
