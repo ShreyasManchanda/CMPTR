@@ -2480,3 +2480,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 8 analysis records in DB
 - Connection pool stable
 
+### 2026-12-24 14:00 — Database Notes
+- PostgreSQL query time: ~1583ms avg
+- 6 analysis records in DB
+- Connection pool stable
+
