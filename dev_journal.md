@@ -2485,3 +2485,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 6 analysis records in DB
 - Connection pool stable
 
+### 2026-12-25 09:00 — Crawler Notes
+- JSON-LD extraction success: ~90%
+- Markdown fallback triggered for 3 stores
+- Firecrawl avg latency: 1652ms per page
+
