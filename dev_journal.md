@@ -2500,3 +2500,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 11 analysis records in DB
 - Connection pool stable
 
+### 2026-12-26 09:58 — Deployment Notes
+- Backend Docker image builds cleanly
+- CORS headers set for Vercel frontend
+- Railway PORT injection confirmed
+
