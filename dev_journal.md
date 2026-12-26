@@ -2505,3 +2505,9 @@ Ongoing development notes, observations, and pipeline metrics.
 - CORS headers set for Vercel frontend
 - Railway PORT injection confirmed
 
+### 2026-12-26 14:00 — Pipeline Health Check
+- Scraper ran on 11 test URLs
+- Normalizer handled 5 currencies
+- Ambiguity agent triggered 19% of the time
+- Avg latency: 1281ms
+
