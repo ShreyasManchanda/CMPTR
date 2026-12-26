@@ -2511,3 +2511,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Ambiguity agent triggered 19% of the time
 - Avg latency: 1281ms
 
+### 2026-12-26 20:30 — Agent Notes
+- Gemini explanation quality: consistent for clear price gaps
+- Ambiguity agent flagged promotional pricing in 9 cases
+- Confidence threshold at 75%
+
