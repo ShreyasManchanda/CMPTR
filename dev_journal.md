@@ -2536,3 +2536,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - 6 analysis records in DB
 - Connection pool stable
 
+### 2026-12-28 14:00 — Frontend Notes
+- React Query stale time: 60s
+- Recharts renders up to 9 competitor data points
+- Mobile layout pass needed on dashboard cards
+
