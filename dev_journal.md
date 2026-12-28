@@ -2531,3 +2531,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Recharts renders up to 5 competitor data points
 - Mobile layout pass needed on dashboard cards
 
+### 2026-12-28 11:20 — Database Notes
+- PostgreSQL query time: ~1552ms avg
+- 6 analysis records in DB
+- Connection pool stable
+
