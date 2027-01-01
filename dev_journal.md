@@ -2589,3 +2589,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 84% confidence
 - Explanation avg length: 79 words
 
+### 2027-01-01 14:59 — Crawler Notes
+- JSON-LD extraction success: ~89%
+- Markdown fallback triggered for 4 stores
+- Firecrawl avg latency: 1714ms per page
+
