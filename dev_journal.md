@@ -2594,3 +2594,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Markdown fallback triggered for 4 stores
 - Firecrawl avg latency: 1714ms per page
 
+### 2027-01-01 20:30 — Crawler Notes
+- JSON-LD extraction success: ~89%
+- Markdown fallback triggered for 3 stores
+- Firecrawl avg latency: 1530ms per page
+
