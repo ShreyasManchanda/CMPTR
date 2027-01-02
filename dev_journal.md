@@ -2604,3 +2604,8 @@ Ongoing development notes, observations, and pipeline metrics.
 - Rules engine withheld recommendation below 73% confidence
 - Explanation avg length: 56 words
 
+### 2027-01-02 14:00 — Pricing Engine Notes
+- Market median verified against manual spot-checks
+- Rules engine withheld recommendation below 83% confidence
+- Explanation avg length: 87 words
+
